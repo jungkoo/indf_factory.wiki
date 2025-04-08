@@ -2,7 +2,8 @@
 supabase 의 결과값을 오토스크롤 처리 해주는 위젯이다.
 
 ### 의존성
-의존성 참고
+의존성 참고 
+
 ```
 dependencies:
   flutter:
@@ -13,6 +14,11 @@ dependencies:
       url: https://github.com/jungkoo/indf_factory.git
       ref: main
 ```
+
+실제 구현한 indf_factory 에서는 아래 2개의 라이브러리를 써서 구현했다
+
+-  supabase_flutter: ^2.8.2
+-  infinite_scroll_pagination: ^5.0.0
 
 ### 샘플코드
 ```dart
